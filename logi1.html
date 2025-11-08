@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salon System Login</title>
+  <style>
+    body {
+      background-image: url('background.jpg');
+      background-size: auto;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      overflow: hidden;
+    }
+    .blur-background {
+      background-image: url('your-background-image.jpg'); 
+      background-size: cover;
+      filter: blur(20px); 
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+    nav {
+      background-color: #333;
+      color: rgb(255, 250, 241);
+      padding: 10px 20px;
+    }
+    .menu {
+      display: flex;
+      font-size: 25px;
+    }
+    .menu li {
+      margin-right: 10px;
+    }
+    .menu li a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s ease;
+      padding: 25px;
+    }
+    .menu li a:hover {
+      color: #4CAF50;
+    }
+    .login-container {
+      background-color: rgba(255, 255, 255, 0.8);
+      border-radius: 10px;
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+      width: 300px;
+      margin: 0 auto;
+      margin-top: 20px; 
+    }
+    h1 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #ff4500;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      padding: 10px 20px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #e34234;
+    }
+    .nav-logo {
+    margin-right: 5px
+    ; 
+}
+/******************************************/
+
+
+	.nav-logo {
+            margin-right: 5px;
+        }
+
+        .nav-logo img {
+            width: 120px; 
+            height: auto;
+        }
+
+
+        .nav-content {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100%;
+        }
+
+        .nav-box {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin: 0 20px;
+        }
+
+        .nav-box a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+
+        .nav-box:hover {
+            background-color: hsla(0, 0%, 100%, 0.2);
+        }
+		nav {
+            background-color: #493e3e;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100px;
+            width: 100%;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100%;
+        }
+
+        .nav-box {
+            background-color: rgba(0, 0, 0, 0.5); 
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin: 0 20px;
+            border: 2px solid transparent; 
+        }
+
+        .nav-box a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+
+        .nav-box:hover {
+            border-color: #ffa703; 
+        }
+  .login-container{
+     margin-top:150px;	 
+  }
+  
+  </style>
+</head>
+<body>
+
+<div class="blur-background"></div>
+
+<nav>
+            <div class="nav-logo">
+                <img src="logo2.jpg" >
+            </div>
+            <div class="nav-content">
+                <div class="nav-box"><a href="hometoday.html">Home</a></div>
+                <div class="nav-box"><a href="type.html">Availabale sevice stations</a></div>
+                <div class="nav-box"><a href="logi1.html">Login</a></div>
+                <div class="nav-box"><a href="registernav.html">Registration</a></div>
+                <div class="nav-box"><a href="contact.html">Contact Us</a></div>
+                <div class="nav-box"><a href="terms.html">Terms & Conditions</a></div>
+            </div>
+        </nav>
+
+<div class="login-container">
+  <h1>No Stress Petrol</h1>
+  <form id="login-form" action="login_handler.php" method="POST">
+    <input name="username" type="text" id="username" placeholder="Username" required><br>
+    <input name="password" type="password" id="password" placeholder="Password" required><br>
+    <button type="submit">Login</button>
+  </form>
+</div>
+<br>
+
+
+
+</body>
+</html>
